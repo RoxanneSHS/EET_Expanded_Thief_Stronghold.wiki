@@ -13,18 +13,15 @@ Date: 28 JUL 06
 
 
 
-Updated Version by Leomar 
-http://www.shsforums.net/index.php?showuser=9003 
-Version 2.20
-Date: 27 March 10
+Updated Version by Roxanne 
+https://baldursextendedworld.com/Branched-EET-Updates-3/
+Version 2.21
+Date: 2017
 
 I want to thank Gebhard for his permission to support Expanded Thief Stronghold.
 
 You can post your bugs and/or questions
-at the English SHS Forum in the Mega Mod Help section: http://www.shsforums.net/index.php?act=SF&f=193
-
-Ihr könnt Eure Bugs und/oder Fragen im Deutschen Kerzenburg Forum posten:
-http://kerzenburg.baldurs-gate.eu/forumdisplay.php?f=2
+at http://baldursextendedworld.com/Vanilla_Forums/categories/mod-help
 
 
 
